@@ -27,9 +27,14 @@
     [super tearDown];
 }
 
-- (void)testExample
+- (void)testAppDelegateOwnsMainWindow
 {
-    XCTFail(@"No implementation for \"%s\"", __PRETTY_FUNCTION__);
+    id<NSApplicationDelegate> delegate = [NSApp delegate];
+    XCTAssertNotNil(delegate, @"The app should have a delegate once launched");
+    XCTAssertEqualObjects(NSStringFromClass([(NSObject *)delegate class]), @"WBAppDelegate");
+
+    NSWindow *window = [(NSObject *)delegate valueForKey:@"window"];
+    XCTAssertNotNil(window, @"MainMenu.xib should connect the delegate's window outlet");
 }
 
 @end
