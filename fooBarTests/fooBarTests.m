@@ -6,6 +6,7 @@
 //  Copyright (c) 2013 Tito Ciuro. All rights reserved.
 //
 // - Just a dummy comment to test things.
+// - Adding a new comment.
 
 #import <XCTest/XCTest.h>
 
