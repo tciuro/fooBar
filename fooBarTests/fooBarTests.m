@@ -7,6 +7,7 @@
 //
 // - Just a dummy comment to test things.
 // - Adding a new comment.
+// - Yet another comment.
 
 #import <XCTest/XCTest.h>
 
